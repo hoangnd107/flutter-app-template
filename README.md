@@ -82,6 +82,18 @@ flutter-app-template/
 
 ---
 
+## Bundled Claude skill: UI/UX
+
+This template ships the [`ui-ux-pro-max`](.claude/skills/ui-ux-pro-max/SKILL.md)
+Claude skill — a priority-ordered UI/UX rule system (accessibility, touch,
+motion, typography, navigation, forms, and a pre-delivery checklist) that covers
+Flutter. Claude Code auto-discovers it from `.claude/skills/`, so any UI work in
+a repo created from this template gets design guidance for free. See
+[.claude/skills/README.md](.claude/skills/README.md) for attribution and license
+(MIT, © NextLevelBuilder).
+
+---
+
 ## Free-tier notes
 
 - **macOS minutes cost 10×** against your free GitHub Actions quota. The free
