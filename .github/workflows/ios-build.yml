@@ -77,6 +77,15 @@ jobs:
           flutter --version
           dart --version
 
+      - name: Generate native platform folders if missing
+        # A freshly-cloned template may ship only Dart source. This adds the
+        # ios/ (and android/) scaffolding to the existing project without
+        # touching lib/ or pubspec.yaml. No-op once the folders are committed.
+        run: |
+          if [ ! -d ios ]; then
+            flutter create --platforms=ios,android --org com.example .
+          fi
+
       - name: Cache pub packages
         uses: actions/cache@v4
         with:
