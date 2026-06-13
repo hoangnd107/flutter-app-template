@@ -50,7 +50,10 @@ jobs:
   build-ios:
     name: Build unsigned IPA
     # macOS minutes count 10x against the free quota — keep this lean.
-    runs-on: macos-14
+    # "macos-latest" tracks the current stable image so the template keeps
+    # working for years; "Select Xcode: latest-stable" below pins the Xcode
+    # line so image upgrades don't silently switch to an Xcode beta.
+    runs-on: macos-latest
     timeout-minutes: 45
 
     steps:
